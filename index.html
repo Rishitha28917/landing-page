@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">MySite</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <h1>Welcome to My Landing Page</h1>
+      <p>This is my first website using HTML, CSS, and JavaScript.</p>
+      <button id="btn">Get Started</button>
+    </section>
+
+    <section id="features" class="features">
+      <div class="card">
+        <h3>Fast</h3>
+        <p>Super fast loading speed.</p>
+      </div>
+      <div class="card">
+        <h3>Responsive</h3>
+        <p>Works on mobile and desktop.</p>
+      </div>
+      <div class="card">
+        <h3>Modern</h3>
+        <p>Clean and modern design.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>© 2026 My Landing Page</p>
+  </footer>
+
+  <script>
+    document.getElementById('btn').addEventListener('click', function() {
+      alert('Button clicked! JavaScript is working.');
+    });
+  </script>
+</body>
+</html>
